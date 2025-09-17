@@ -1,0 +1,3 @@
+C:/Users/jokuta01/OneDrive - Wayne State College/ProgrammingDebbie/blackJack/cmake-build-debug/CMakeFiles/blackJack.dir
+C:/Users/jokuta01/OneDrive - Wayne State College/ProgrammingDebbie/blackJack/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/jokuta01/OneDrive - Wayne State College/ProgrammingDebbie/blackJack/cmake-build-debug/CMakeFiles/rebuild_cache.dir
